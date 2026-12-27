@@ -28,13 +28,12 @@ const HeroInline = () => {
           </div>
         </div>
 
-        <div className="w-full">
-          <div className="relative w-full h-[300px] md:h-[450px] rounded-2xl overflow-hidden border border-[#007bff]/40 bg-card shadow-2xl">
+        <div className="w-full flex justify-center lg:justify-end">
+          <div className="relative w-full max-w-[min(460px,100%)] lg:max-w-[min(100%,54vh)] aspect-[3/4] rounded-2xl overflow-hidden border border-[#007bff]/40 bg-card shadow-2xl">
             <img
-              src="https://storage.googleapis.com/webild/users/user_3CAbs2mtVAarsbwSrty8hTuKmCw/uploaded-1793985590522-o173r5d6.jpg"
-              alt="California Container Works shipping container mural"
-              className="w-full h-full object-cover object-[center_70%] block rounded-2xl"
-              style={{ objectFit: "cover", objectPosition: "center 70%" }}
+              src="https://storage.googleapis.com/webild/users/user_3CAbs2mtVAarsbwSrty8hTuKmCw/uploaded-1798407828532-zg2ddu14.png"
+              alt="California Container Works shipping container mural at sunset with blue underglow lighting"
+              className="w-full h-full object-contain object-center block"
               loading="eager"
             />
           </div>
