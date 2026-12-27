@@ -13,8 +13,8 @@ const secondaryButton = {
 
 const HeroInline = () => {
   return (
-    <section aria-label="Hero section" className="relative pt-20 sm:pt-24 lg:pt-28 pb-6 lg:pb-12 min-h-[calc(100vh-5rem)] flex flex-col justify-center bg-background overflow-hidden">
-      <div className="w-content-width mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12 items-center my-auto">
+    <section aria-label="Hero section" className="relative pt-24 sm:pt-28 lg:pt-28 pb-8 lg:pb-12 min-h-[calc(100vh-5rem)] flex flex-col justify-center bg-background overflow-hidden">
+      <div className="w-content-width mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] gap-8 lg:gap-10 xl:gap-12 items-center my-auto">
         <div className="flex flex-col items-start gap-4 text-left">
           <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-foreground tracking-tight leading-tight">
             Custom, New & Used Shipping Containers in the Inland Empire
@@ -28,14 +28,15 @@ const HeroInline = () => {
           </div>
         </div>
 
-        <div className="w-full flex justify-center lg:justify-end">
-          <div className="relative w-full max-w-[min(460px,100%)] lg:max-w-[min(100%,54vh)] aspect-[3/4] rounded-2xl overflow-hidden border border-[#007bff]/40 bg-card shadow-2xl">
+        <div className="w-full">
+          <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden border border-[#007bff]/40 bg-card shadow-[0_24px_64px_-16px_rgba(0,123,255,0.28)]">
             <img
               src="https://storage.googleapis.com/webild/users/user_3CAbs2mtVAarsbwSrty8hTuKmCw/uploaded-1798407828532-zg2ddu14.png"
               alt="California Container Works shipping container mural at sunset with blue underglow lighting"
-              className="w-full h-full object-contain object-center block"
+              className="w-full h-full object-cover object-[50%_68%] block"
               loading="eager"
             />
+            <div className="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-inset ring-foreground/10" />
           </div>
         </div>
       </div>
